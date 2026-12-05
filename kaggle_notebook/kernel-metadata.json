@@ -1,0 +1,16 @@
+{
+  "id": "bhanuprakash4499/llm-classification-tf-idf-baseline",
+  "title": "LLM Classification TF-IDF Baseline",
+  "code_file": "llm-classification-tf-idf-baseline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "machine_shape": "",
+  "dataset_sources": [],
+  "competition_sources": ["llm-classification-finetuning"],
+  "kernel_sources": [],
+  "model_sources": []
+}

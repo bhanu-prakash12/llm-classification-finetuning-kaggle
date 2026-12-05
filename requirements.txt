@@ -1,0 +1,6 @@
+kaggle
+python-dotenv[cli]
+pandas
+numpy
+scikit-learn
+six
