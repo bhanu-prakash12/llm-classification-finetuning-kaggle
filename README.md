@@ -165,20 +165,21 @@ retrying.
 
 ## 7. Upload the notebook to Kaggle
 
-The private Kaggle notebook is in `kaggle_notebook\`. Its metadata attaches the
-competition data source and the notebook writes its result to
+For a fresh upload, use
+[`llm_classification_finetuning_submission.ipynb`](./llm_classification_finetuning_submission.ipynb)
+from this folder. In Kaggle, choose **Create Notebook**, create a Python
+notebook, and use the notebook editor's **Import Notebook** option to select
+this `.ipynb`. Then use **Add Input** to attach the **LLM Classification
+Finetuning** competition data. The notebook searches recursively under
+`/kaggle/input` for the three competition CSVs and writes its result to
 `/kaggle/working/submission.csv`.
 
-To upload or update it from PowerShell:
+Run every cell, then choose **Save Version** and **Save & Run All**. Once the
+run succeeds, return to **Submit to Competition**, select the notebook and
+successful version, and submit its `submission.csv` output. Direct file upload
+may be unavailable for this competition.
 
-```powershell
-dotenv run -- kaggle kernels push -p kaggle_notebook
-```
-
-The notebook was uploaded as version 1 at
-[LLM Classification TF-IDF Baseline](https://www.kaggle.com/code/bhanuprakash4499/llm-classification-tf-idf-baseline).
-Kaggle accepted the upload, but its run failed because it could not find
-`train.csv` under `/kaggle/input`. Check the notebook's Input panel to ensure
-the competition files are attached and accessible, then rerun it. No output
-CSV was produced by that Kaggle run; the locally generated `submission.csv`
-remains available in this folder.
+The earlier notebook upload at
+[LLM Classification TF-IDF Baseline](https://www.kaggle.com/code/bhanuprakash4499/llm-classification-tf-idf-baseline)
+was not accessible from the user's browser and its run failed because the
+competition data was not found. Use the fresh local notebook above instead.
